@@ -166,13 +166,7 @@ X_adv = X + ε × sign(∇X Loss(model, X, y))
 
 ---
 
-## 👥 Team
 
-| Name | Role |
-|------|------|
-| [Your Name] | ML Engineer, Developer |
-| [Team Member 2] | Data Preprocessing, Research |
-| [Team Member 3] | Real-Time Module, Testing |
 
 ---
 
@@ -184,6 +178,3 @@ https://www.unb.ca/cic/datasets/nsl.html
 
 ---
 
-## 📝 License
-
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
